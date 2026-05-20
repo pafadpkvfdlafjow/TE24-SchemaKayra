@@ -1,0 +1,73 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+#Table{
+    border: solid;
+    width: 70%;
+    border-radius: 10px;
+    height: 500px;
+    margin: 0px;
+
+    display: grid;
+    grid-template: repeat(10,1fr)/repeat(10 ,1fr);
+}
+
+#Time{
+
+    border: solid red;
+
+    grid-column: 1/1;
+    grid-row: 1/11;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+.TimeContent{
+    transform: translate(0,15px);
+    align-self: center;
+}
+
+#Days{
+    border: solid red;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+
+    grid-column: 2/11;
+    grid-row: 1/1;
+}
+
+.DayContent{
+    width: 15%;
+    height: 50%;
+    align-self: center;
+}
+
+#Content{
+    border: solid blue;
+
+    grid-column: 2/11;
+    grid-row: 2/11;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.ContentContent{
+    
+    height: 100%;
+    width: 20%;
+    border: solid;
+
+    grid-template: repeat(1,1fr)/repeat(20 ,1fr);
+}
